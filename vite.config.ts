@@ -7,6 +7,10 @@ import { sveltekit } from '@sveltejs/kit/vite';
 export default defineConfig({
 	plugins: [tailwindcss(), sveltekit(), devtoolsJson()],
 
+	server: {
+		allowedHosts: ['whole-cars-bet.loca.lt']
+	},
+
 	test: {
 		expect: { requireAssertions: true },
 
